@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/04059381-4164-4398-bdc1-32bfe14a4a13
+
 # Lab 18 — ViewModel et LiveData
 
 ## Objectif
@@ -9,7 +13,10 @@ et un ViewModel (persistant grâce au ViewModelStore).
 ## Partie 1 — Problème sans ViewModel
 
 **Démonstration vidéo :**  
-<video src="video-demo1.mp4" controls width="500"></video>
+
+
+https://github.com/user-attachments/assets/3ff00fde-8ac1-4131-bf61-30d0ffdc96e2
+
 
 Dans cette vidéo, j’incrémente le compteur, puis je tourne l’écran.  
 On constate que le compteur revient à **0** → les données sont perdues.
@@ -19,7 +26,10 @@ On constate que le compteur revient à **0** → les données sont perdues.
 ## Partie 2 — Solution avec ViewModel + LiveData
 
 **Démonstration vidéo :**  
-<video src="video-demo2.mp4" controls width="500"></video>
+
+
+https://github.com/user-attachments/assets/6938b673-3fce-40f1-bfb1-8124a39dd685
+
 
 Même scénario : incrémentations, puis rotation de l’écran.  
 Cette fois, le compteur **conserve sa valeur** grâce au ViewModel.  
