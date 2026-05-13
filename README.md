@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/04059381-4164-4398-bdc1-32bfe14a4a13
-
 # Lab 18 — ViewModel et LiveData
 
 ## Objectif
@@ -51,6 +47,3 @@ L’application présente désormais **4 boutons** :
 postValue() est thread‑safe, contrairement à setValue() qui doit être appelé sur le thread principal.
 
 ---
-
-## Test de persistance
-15 incréments → rotation → données intactes (visible dans les vidéos).
